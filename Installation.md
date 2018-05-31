@@ -11,9 +11,9 @@ to easily uninstall Python 3.
 Python 2 does not need to be uninstalled.
 Installation can be split in 4 parts.
 
-1.Connect the spectrometer and the BNC via USB-to-Serial to the computer to be used for installation and operating.
+1. Connect the spectrometer and the BNC via USB-to-Serial to the computer to be used for installation and operating.
 
-2.Installing Anaconda Python
+2. Installing Anaconda Python
 
 Anaconda Python 3.6 environment (env. 0.5 Gb disk space required) was used to write
 the CALOA application, and is used during installation and execution.
@@ -29,19 +29,19 @@ In the end of installation, after VSCode installation is prompted, install it.
 This will need an internet connection, if you do not have one, there is an installer
 along with
 
-3.Installing PySerial
+3. Installing PySerial
 
 PySerial is a module used by Python to communicate with serial ports.
 This module will be installed automatically, as long as you have correctly
 followed previous steps.
 
-4.Installing FTDI CDM Drivers
+4. Installing FTDI CDM Drivers
 
 FTDI CDM Drivers is needed for USB-to-Serial interfacing.
 A new installation window will pop-up, simply follow the steps given by the
 installer.
 
-5.Installing CALOA
+5. Installing CALOA
 
 This is the program that pilots communication with both BNC generator and Avantes
 fiber spectrometers.
